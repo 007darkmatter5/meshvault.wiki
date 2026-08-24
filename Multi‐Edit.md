@@ -1,0 +1,3 @@
+You now have the ability to edit multiple models at once.
+
+In the Browse tab, click the Select button in the top right-hand corner. This gives you the ability to individually select model, select all models or all models on the page. After you make your selection, click the Edit button fill out the fields you want to adjust, then click the Apply to # button. Once finished maching your adjustments click the Done button to turn off the multi-editor mode.
