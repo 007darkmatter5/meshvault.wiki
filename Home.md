@@ -32,11 +32,16 @@ It is built for a home server. One container, one SQLite database, no cloud acco
 * **[Backups and updating](Backups-and-updating)** — what to keep, how to upgrade
 * **[Troubleshooting](Troubleshooting)** — when something is not working
 
+## Project
+
+* **[Roadmap](Roadmap)** — what is shipped, what is half-built, what is next
+
 ---
 
 ## What it does not do
 
-Being straight about the edges, so nothing here is a surprise:
+Being straight about the edges, so nothing here is a surprise. The [Roadmap](Roadmap) has
+the full picture.
 
 * **It does not move or rename your files.** [Organizing files](Organizing-files) can plan a
   layout and show you exactly what it would do, but applying that plan is not built yet.
