@@ -23,6 +23,7 @@ It is built for a home server. One container, one SQLite database, no cloud acco
 * **[Editing a model](Editing-a-model)** — designers, tags, notes, source links
 * **[Multi-Edit](Multi‐Edit)** — changing many models at once
 * **[The 3D viewer](The-3D-viewer)** — controls, and setting a card image
+* **[Downloading files](Downloading-files)** — a file, a sculpt, a model or a collection
 * **[Painting](Painting)** — paint racks, schemes and finished photos
 * **[Organizing files](Organizing-files)** — planning a folder layout
 
@@ -45,8 +46,9 @@ the full picture.
 
 * **It does not move or rename your files.** [Organizing files](Organizing-files) can plan a
   layout and show you exactly what it would do, but applying that plan is not built yet.
-* **There is no upload or download.** Models get into the library by you putting them
-  there — over SMB, a share, however you already work.
+* **There is no upload.** Models get into the library by you putting them there — over SMB,
+  a share, however you already work. Getting them back out is built:
+  [Downloading files](Downloading-files).
 * **It reads STL and 3MF.** Other formats are catalogued and listed, but only these two get
   a thumbnail and a 3D preview.
 

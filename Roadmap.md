@@ -20,6 +20,7 @@ one to read.
 | **3D viewer** | STL and 3MF, view presets, turntable, snapshot as card image, remembered angle |
 | **Multi-Edit** | Designer, tags, collection and favourites across a whole selection at once |
 | **Collections and favourites** | Private to each account |
+| **Download** | A file, one sculpt, a model or a whole collection, zipped on the way out |
 | **Designers** | Collected automatically, with profile links and notes |
 | **Accounts** | Administrator and member roles, registration control, last-admin guardrails |
 | **Public browsing** | Optional read-only access without an account |
@@ -54,10 +55,7 @@ Roughly in the order they would be built, because each leans on the one before.
 **1. Organize: apply and undo.** Finishing the above. This is also the first feature that
 writes to a model library at all, so it is where the write-safety machinery gets built.
 
-**2. Download.** Streaming a model's folder as a ZIP, and single files directly. Read-only,
-so it needs none of the above — the quickest useful thing on this list.
-
-**3. Upload.** Adding models through the browser. Deliberately last: it needs a writable
+**2. Upload.** Adding models through the browser. Deliberately last: it needs a writable
 library, and it should reuse the safety built for organizing rather than inventing a second
 way to write.
 
@@ -74,6 +72,15 @@ but no feature moves or renames files yet, so today it records intent and nothin
 
 **Model notes are not private.** They are visible to every signed-in account, and to anyone
 at all if [public browsing](Accounts-and-access) is on.
+
+**A ZIP download cannot be resumed, and shows no progress.** Archives are built as they are
+sent rather than staged on disk, so the browser is never told how big the result will be. A
+transfer that drops starts again. It is the difference between a nuisance and a real problem
+only on very large collections over a slow share — see
+[Downloading files](Downloading-files).
+
+**Anyone signed in can download anything they can see.** There is no per-library or
+per-model download permission, so a Member has the same reach as an administrator here.
 
 **Only STL and 3MF get a preview.** Everything else is catalogued and listed but has no
 thumbnail and no 3D view. OBJ, PLY, STEP and the rest are inventory, not preview.

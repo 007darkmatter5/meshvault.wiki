@@ -9,6 +9,7 @@
 * [Editing a model](Editing-a-model)
 * [Multi-Edit](Multi‐Edit)
 * [The 3D viewer](The-3D-viewer)
+* [Downloading files](Downloading-files)
 * [Painting](Painting)
 * [Organizing files](Organizing-files)
 

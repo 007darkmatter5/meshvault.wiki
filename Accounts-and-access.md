@@ -55,9 +55,13 @@ Turned on, anyone who can reach the address reads the catalog without signing in
 
 **They get:** Browse, model pages, the 3D viewer, the designers list.
 
-**They cannot:** change, rename, tag, favourite, upload, organise or snapshot anything.
-Collections, favourites and paint racks belong to an account and stay hidden, as do
-Libraries, Accounts, Diagnostics and Settings.
+**They cannot:** change, rename, tag, favourite, upload, organise or snapshot anything, and
+they **cannot download**. Collections, favourites and paint racks belong to an account and
+stay hidden, as do Libraries, Accounts, Diagnostics and Settings.
+
+[Downloading](Downloading-files) needs an account whichever way this setting is set. The
+viewer sends a visitor a reduced copy of a mesh built for the browser; a download hands over
+the creator's file exactly as it came, and those are different things to leave open.
 
 The controls that write are not drawn for a signed-out visitor at all, rather than drawn and
 disabled — there is nothing there to click.
