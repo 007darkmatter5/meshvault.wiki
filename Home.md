@@ -2,10 +2,14 @@
 
 A self-hosted catalog for a 3D printing model collection.
 
-MeshVault indexes the model folders you already have. It reads them where they sit and
-never moves or renames anything, and adds the things a folder full of ZIPs cannot give
-you: search, tags, designers, source links, collections, rendered thumbnails and an
-in-browser 3D preview you can spin and take a picture of.
+MeshVault indexes the model folders you already have. It reads them where they sit and adds
+the things a folder full of ZIPs cannot give you: search, tags, designers, source links,
+collections, rendered thumbnails and an in-browser 3D preview you can spin and take a
+picture of.
+
+It can also tidy the folders themselves — splitting a pack into a folder per mini, gathering
+the supported and hollowed copies of one mini together, and renaming to a convention you
+choose. It plans that in full and shows you every path before anything moves.
 
 It is built for a home server. One container, one SQLite database, no cloud account.
 
@@ -20,12 +24,13 @@ It is built for a home server. One container, one SQLite database, no cloud acco
 ## Using it
 
 * **[Browsing and searching](Browsing-and-searching)** — filters, tags, collections
+* **[Sculpts and variants](Sculpts-and-variants)** — the four words everything else uses
 * **[Editing a model](Editing-a-model)** — designers, tags, notes, source links
 * **[Multi-Edit](Multi‐Edit)** — changing many models at once
 * **[The 3D viewer](The-3D-viewer)** — controls, and setting a card image
 * **[Downloading files](Downloading-files)** — a file, a sculpt, a model or a collection
 * **[Painting](Painting)** — paint racks, schemes and finished photos
-* **[Organizing files](Organizing-files)** — planning a folder layout
+* **[Organizing files](Organizing-files)** — planning and applying a folder layout
 
 ## Running it
 
@@ -44,8 +49,9 @@ It is built for a home server. One container, one SQLite database, no cloud acco
 Being straight about the edges, so nothing here is a surprise. The [Roadmap](Roadmap) has
 the full picture.
 
-* **It does not move or rename your files.** [Organizing files](Organizing-files) can plan a
-  layout and show you exactly what it would do, but applying that plan is not built yet.
+* **It does not move anything without being told to.** [Organizing files](Organizing-files)
+  plans a layout, shows every path, and only writes when you press Apply — with an undo for
+  the whole run. A library marked read-only refuses outright.
 * **There is no upload.** Models get into the library by you putting them there — over SMB,
   a share, however you already work. Getting them back out is built:
   [Downloading files](Downloading-files).

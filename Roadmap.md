@@ -19,7 +19,10 @@ one to read.
 | **Model pages** | Rename, designer, source link, licence, tags, notes, file listing |
 | **3D viewer** | STL and 3MF, view presets, turntable, snapshot as card image, remembered angle |
 | **Multi-Edit** | Designer, tags, collection and favourites across a whole selection at once |
-| **Collections and favourites** | Private to each account |
+| **Collections** | Shared with everyone; can name a folder level when organizing |
+| **Favourites** | Private to each account |
+| **Sculpts and variants** | Read from filenames, corrected by hand, pinned once you do |
+| **Organize** | Plans a layout, applies it with undo, and settles the convention it used |
 | **Download** | A file, one sculpt, a model or a whole collection, zipped on the way out |
 | **Designers** | Collected automatically, with profile links and notes |
 | **Accounts** | Administrator and member roles, registration control, last-admin guardrails |
@@ -31,18 +34,15 @@ one to read.
 
 ## In progress
 
-### Organizing files — planning only
+### Pack files
 
-[Organizing files](Organizing-files) works out where every model would go under a folder
-template, and shows the whole plan with clashes flagged. **It cannot apply that plan.**
+A pack often ships a `readme.txt` or a licence covering the whole thing rather than any one
+mini. Organizing puts those in the folder the pack's minis share, which is the right place
+on disk — but a folder holding no mesh is not a model, so **the file is not listed anywhere
+in the app**. It is correctly placed and invisible.
 
-What is missing before it can:
-
-* **A journal and an undo.** Every move recorded from and to, and one button to put them all
-  back. Moving several hundred folders with no way back is not something to ship.
-* **The move and the database update as one unit.** MeshVault matches models to their rows
-  by path. Files moving without the database following in the same breath would look like a
-  deletion and a new model on the next scan, taking tags, notes and favourites with them.
+Giving them a home means indexing folders that sit above sculpt folders and showing their
+contents on each mini in the pack. Not built.
 
 Until both exist, the page plans and nothing more, and nothing on it writes to your library.
 
@@ -52,8 +52,7 @@ Until both exist, the page plans and nothing more, and nothing on it writes to y
 
 Roughly in the order they would be built, because each leans on the one before.
 
-**1. Organize: apply and undo.** Finishing the above. This is also the first feature that
-writes to a model library at all, so it is where the write-safety machinery gets built.
+**1. Pack files.** Somewhere for a pack's readme and licence to live, as above.
 
 **2. Upload.** Adding models through the browser. Deliberately last: it needs a writable
 library, and it should reuse the safety built for organizing rather than inventing a second
@@ -66,9 +65,6 @@ Nothing here has a date. This is a self-hosted project maintained in spare time.
 ## Known gaps
 
 Things that are true today and worth knowing before they surprise you.
-
-**"Organize allowed" gates nothing.** Every library shows the setting and it can be changed,
-but no feature moves or renames files yet, so today it records intent and nothing more.
 
 **Model notes are not private.** They are visible to every signed-in account, and to anyone
 at all if [public browsing](Accounts-and-access) is on.

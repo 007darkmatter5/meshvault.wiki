@@ -16,7 +16,7 @@ Down the left:
 | --- | --- |
 | **Library** | One library, when you have several |
 | **Designer** | Everything by one person, with counts |
-| **Collection** | One of your own groupings |
+| **Collection** | One grouping — a pack, a print queue, a project |
 | **Source** | Where it came from — MakerWorld, Printables, Thingiverse |
 | **Sort** | Name, recently added, or largest |
 | **Favorites only** | Just yours |
@@ -46,17 +46,29 @@ The fastest route from an unsorted pile to something usable:
 Tagging works the same way: filter to something the tag describes, select all matching, add
 the tag once.
 
+## One card per mini, not per folder
+
+Creators often ship one mini as several folders — `Supported/`, `Hollowed/`, `No logo/`.
+Browse notices they hold the same sculpt and shows them as **one card**, with every file on
+one page.
+
+Nothing is moved to make that happen. It is worked out from the files and kept up to date on
+every scan, so a scan that finds a fourth copy folds it in without you doing anything. To
+split a card back apart, correct the sculpt on one of the folders — see
+[Sculpts and variants](Sculpts-and-variants).
+
+A folder holding *several* sculpts — a pack — stays one card until you organize it.
+
 ## Collections
 
-Collections are your own groupings — a print queue, a project, a gift list. **They are
-private to your account**, so two people on the same instance keep their own.
+Collections are groupings: a pack, a print queue, a project, a gift list. Make one from the
+**Collections** page or from a model's page. A model can be in as many as you like.
 
-Make one from the **Collections** page, or from a model's page. A model can be in as many as
-you like.
-
-Tags and designers are the opposite: **shared**, because they describe the model rather than
-the person looking at it. If you tag something `dragon`, everyone sees that.
+**Collections are shared** with everyone on the instance, along with tags and designers,
+because a collection can name a folder on disk. That makes it a fact about the model rather
+than about who is looking.
 
 ## Favourites
 
-The star on a model's page. Also private to your account.
+The star on a model's page, and **private to your account**. Two people can disagree about
+what is a favourite and nothing on disk moves.

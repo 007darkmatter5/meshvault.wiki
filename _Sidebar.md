@@ -6,6 +6,7 @@
 
 ### Using it
 * [Browsing and searching](Browsing-and-searching)
+* [Sculpts and variants](Sculpts-and-variants)
 * [Editing a model](Editing-a-model)
 * [Multi-Edit](Multi‐Edit)
 * [The 3D viewer](The-3D-viewer)

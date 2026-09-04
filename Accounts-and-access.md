@@ -7,8 +7,7 @@ There are two.
 **Administrator** — everything a member can do, plus libraries, scans, imports, accounts,
 diagnostics and settings.
 
-**Member** — browses the catalog, edits model metadata, and keeps their own collections and
-favourites.
+**Member** — browses the catalog, edits model metadata, and keeps their own favourites.
 
 The **first account created becomes an administrator**, and creating it closes registration.
 Everyone after that is created from **Settings → Accounts**, defaulting to Member.
@@ -19,15 +18,21 @@ Worth knowing before you add people, because it surprises everyone once.
 
 | Yours alone | Shared with everyone |
 | --- | --- |
-| Collections | Tags |
-| Favourites | Designers |
-| Paint rack | Source links and licences |
+| Favourites | Tags |
+| Paint rack | Designers |
+| | **Collections** |
+| | Source links and licences |
 | | Model names and notes |
 | | Card images |
 | | Painting schemes (owned, but readable by all) |
 
-Tags and designers describe the **model**, not the person looking at it, so a Member editing
-tags changes them for everyone. Collections and favourites describe **you**.
+Tags, designers and collections describe the **model**, not the person looking at it, so a
+Member editing them changes them for everyone. Favourites describe **you**.
+
+**Collections used to be private and are not any more.** They can name a folder on disk —
+`{collection}` is a level in the folder template — so while they were per-account, the
+layout of the share depended on who was signed in. Deleting an account no longer deletes
+collections either: they belong to the library.
 
 ## Opening registration
 

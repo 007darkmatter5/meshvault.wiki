@@ -4,8 +4,9 @@ Open any model from Browse. Everything on this page can be changed by any signed
 
 ## Name
 
-Models are named after their folder. The **pencil** renames one without touching anything on
-disk, and a **restore** icon appears afterwards to go back to the folder name.
+Models are named after their folder, and follow it if organizing moves them. The **pencil**
+renames one without touching anything on disk — a name you type is yours and stops tracking
+the folder — and a **restore** icon appears afterwards to go back to the folder name.
 
 Useful when the folder is called `thing_4821` or `(2) FINAL v3 supported`.
 
@@ -45,13 +46,43 @@ Notes are shared with everyone signed in, and visible to anonymous visitors if
 
 ## Collections and favourites
 
-Both **private to your account**. Tick a collection to add the model, or make a new one
-inline. The star at the top favourites it.
+Tick a collection to add the model, or make a new one inline. The star at the top of the
+page favourites it.
+
+**Collections are shared** with everyone on the instance, because they can name a folder on
+disk. **Favourites are private** to your account. See
+[Sculpts and variants](Sculpts-and-variants) for the difference and why it falls that way.
+
+A model in more than one collection gets a small **star** beside each. The starred one names
+its folder when your template uses `{collection}`; the rest are just groupings.
+
+## Sculpts
+
+Which minis this folder holds, and which copy of each you own.
+
+```
+Sculpts (3)
+  Orc Chief            ✎
+      Plain        orc-chief.stl
+      Supported    orc-chief-supported.stl
+  Orc Grunt            ✎
+  Orc Shaman           ✎
+```
+
+From here you can rename a sculpt in one go, merge two by renaming one onto the other, move
+files between sculpts, and set variants on several at once. Anything MeshVault could not
+name appears under **Needs a name** — organizing will not file those until you name them.
+
+Corrections are pinned and survive rescans. Full detail on
+[Sculpts and variants](Sculpts-and-variants).
+
+If the panel says the folder holds several sculpts, it is a pack rather than a mini —
+[Organizing files](Organizing-files) can give each one its own folder.
 
 ## Files
 
 Everything in the model's folder, with kind, size and modified date. Hover a name for its
-full path.
+full path. The same rows as the Sculpts panel, seen as bytes on a disk rather than as minis.
 
 MeshVault does not open, extract or convert these — it lists what is there.
 

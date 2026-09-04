@@ -13,6 +13,7 @@ knows lives in `/data`:
 | `thumbnails/` `geometry/` | Rebuildable, but slowly — worth keeping |
 | `photos/` | Finished-model photos. **Not rebuildable** |
 | `keys/` | Sign-in keys. Lose them and everyone is signed out |
+| `backups/` | Copies taken before each upgrade. Handy, not precious |
 | `staging/` | Temporary. Safe to skip |
 
 `meshvault.db` and `photos/` are the two that cannot be recreated. The caches would rebuild
@@ -31,8 +32,21 @@ actually included.
 Database migrations run automatically at startup, before the app accepts any traffic. There
 is no manual step and no maintenance window.
 
-Migrations are additive — new columns and tables. An update does not discard what you have
-typed.
+**MeshVault copies the database aside first.** Whenever an update has schema changes waiting,
+it writes a snapshot to `/data/backups/` before applying them, keeping the newest five. If it
+cannot write that copy it **stops rather than starting** — a server that refuses to start
+tells you why and is fixable in minutes, where a database changed with no copy is not.
+
+```
+/data/backups/meshvault-20260904-181200-before-SharedCollections.db
+```
+
+Most migrations only add columns and discard nothing. **Some move rows and cannot be undone**
+— the one that made collections shared merges two accounts' collections of the same name into
+one, unioning their contents. That is what the automatic copy is for.
+
+Your own backup of `/data` is still the one that matters, because it covers the photos and
+the caches too. The automatic copy covers exactly one risk: an upgrade you want to walk back.
 
 ### If Check for Updates never finds one
 
@@ -46,8 +60,12 @@ commit, so `ghcr.io/007darkmatter5/meshvault:sha-abc1234` pins one exactly.
 
 One caveat worth knowing: **migrations do not run backwards**. If a newer version added a
 column, rolling back to an older image leaves that column sitting there unused, which is
-harmless. Rolling back across something larger is not something to do casually — take a copy
-of `meshvault.db` first.
+harmless.
+
+Rolling back across a migration that **moved rows** is different — the data is already merged,
+and an older image cannot unpick it. That is when you restore the snapshot from
+`/data/backups/`: stop the container, put the file back as `/data/meshvault.db`, and start
+the older image.
 
 ## Checking what you are running
 

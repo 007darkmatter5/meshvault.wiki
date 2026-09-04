@@ -82,6 +82,9 @@ Removing a library removes its catalog entries. **Nothing on disk is deleted.**
 
 ## "Organize allowed" versus "Read-only"
 
-The chip on each library says which mode it is in — but as of today this setting **gates
-nothing**, because no feature moves or renames files yet. See
-[Organizing files](Organizing-files).
+The chip on each library says which mode it is in, and it is enforced: a **Read-only**
+library refuses to be organized, checked when a plan is applied rather than only hidden in
+the page. See [Organizing files](Organizing-files).
+
+On Unraid the template also mounts `/models` read-only at the Docker level. That has to be
+`rw` before anything can move, whatever this switch says.
